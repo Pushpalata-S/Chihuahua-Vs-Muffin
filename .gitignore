@@ -1,0 +1,19 @@
+# Python Virtual Environments
+.venv/
+3lc-env/
+env/
+
+# Datasets (NEVER push the images!)
+data/
+
+# Model Weights (Too massive for GitHub)
+*.pth
+*.pt
+
+# Kaggle Submissions
+*.csv
+
+# Cache and temporary files
+__pycache__/
+*.pyc
+.DS_Store
